@@ -1,0 +1,31 @@
+name: update-cn
+on:
+  schedule:
+    - cron: "25 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tv-sources-enc
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: 中文目录源检测（密文进密文出）
+        env:
+          ENC_KEY_HEX: ${{ secrets.ENC_KEY_HEX }}
+        run: node scripts/update.mjs cn
+      - name: 有变化自动提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media/tv-sources.enc
+          if git diff --cached --quiet; then echo "no changes";
+          else git commit -m "chore: 中文台源每小时检测 $(date -u +%F-%H)"; git push; fi
+
