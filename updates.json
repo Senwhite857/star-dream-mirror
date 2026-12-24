@@ -27,13 +27,15 @@
   },
   "novamedia": {
    "name": "Nova Media",
-   "version": "1.33",
-   "versionCode": 34,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.33/NovaMedia-v1.33.apk",
-   "sha256": "2aa7e5061bdeee4c71b64787168157d34def8883a6c77e0d0938e8b8bd22f67f",
+   "version": "1.34",
+   "versionCode": 35,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.34/NovaMedia-v1.34.apk",
+   "sha256": "c233342143e1ef65eec842f137945c962fae2e8b8bf80be416e4dbf9e033a4c5",
    "notes": [
-    "全球台：20778台按国家选台，电视/FAST/电台分清",
-    "六地官网台单独分类，官网直播页应用内打开",
+    "新图标：地球金耳机",
+    "没有直链的不要：六地官网台和全球台只显示直链可播的台，点开app里直接播",
+    "无直链的官网台、油管/RTMP/网页链接全部不显示，不再打开官网网页灰屏",
+    "https直链排前面、地区限制标清排最后，死台12秒内自动跳下一个",
     "滑掉就关闭：最近任务往上滑掉，声音停、通知消失"
    ]
   },
