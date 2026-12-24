@@ -1,37 +1,40 @@
 {
-  "apps": {
-    "stardream": {
-      "name": "Star Dream",
-      "version": "1.82",
-      "versionCode": 83,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.82/StarDream-v1.82.apk",
-      "sha256": "27c33a6a499c920a52d2f13f0161106e16e8259cb89a8f707fefcf08987d6e3f",
-      "notes": [
-        "软件自己升级：打开自动查新版，弹窗点立即升级软件里下载校验后跳安装页",
-        "主页外置同步收藏按钮：点按一键同步，长按看钥匙",
-        "设置与关于页可手动检查升级"
-      ]
-    },
-    "unichat": {
-      "name": "UniChat",
-      "version": "2.08",
-      "versionCode": 109,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/unichat-v2.08/UniChat-v2.08.apk",
-      "sha256": "bc8a7149be6ca63333a9b722417308d1a7bb97d1a563f5c48e408d2cebf82868",
-      "notes": [
-        "欧易授权直达、扫码付款、手势钱包修复"
-      ]
-    },
-    "novamedia": {
-      "name": "Nova Media",
-      "version": "1.32",
-      "versionCode": 33,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.32/NovaMedia-v1.32.apk",
-      "sha256": "ab329dc7dafd3f775a64964f77b3d665ae44ad8e53c834437ac41779936e81a9",
-      "notes": [
-        "软件自己升级：打开自动查新版，弹窗点立即升级软件里下载校验后跳安装页",
-        "使用说明页可手动检查升级"
-      ]
-    }
+ "apps": {
+  "stardream": {
+   "name": "Star Dream",
+   "version": "1.82",
+   "versionCode": 83,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.82/StarDream-v1.82.apk",
+   "sha256": "27c33a6a499c920a52d2f13f0161106e16e8259cb89a8f707fefcf08987d6e3f",
+   "notes": [
+    "软件自己升级：打开自动查新版，弹窗点立即升级软件里下载校验后跳安装页",
+    "主页外置同步收藏按钮：点按一键同步，长按看钥匙",
+    "设置与关于页可手动检查升级"
+   ]
+  },
+  "unichat": {
+   "name": "UniChat",
+   "version": "2.09",
+   "versionCode": 110,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/unichat-v2.09/UniChat-v2.09.apk",
+   "sha256": "d949b7e64d53457487f012648087a6409d32f553c0416a7adb9299c2fd9185a3",
+   "notes": [
+    "机器人聊天☰菜单按钮",
+    "管理bot自动内置不用添加",
+    "定位修复不再卡住",
+    "软件自升级"
+   ]
+  },
+  "novamedia": {
+   "name": "Nova Media",
+   "version": "1.32",
+   "versionCode": 33,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.32/NovaMedia-v1.32.apk",
+   "sha256": "ab329dc7dafd3f775a64964f77b3d665ae44ad8e53c834437ac41779936e81a9",
+   "notes": [
+    "软件自己升级：打开自动查新版，弹窗点立即升级软件里下载校验后跳安装页",
+    "使用说明页可手动检查升级"
+   ]
   }
+ }
 }
