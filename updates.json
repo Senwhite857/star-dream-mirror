@@ -27,13 +27,14 @@
   },
   "novamedia": {
    "name": "Nova Media",
-   "version": "1.32",
-   "versionCode": 33,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.32/NovaMedia-v1.32.apk",
-   "sha256": "ab329dc7dafd3f775a64964f77b3d665ae44ad8e53c834437ac41779936e81a9",
+   "version": "1.33",
+   "versionCode": 34,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.33/NovaMedia-v1.33.apk",
+   "sha256": "2aa7e5061bdeee4c71b64787168157d34def8883a6c77e0d0938e8b8bd22f67f",
    "notes": [
-    "软件自己升级：打开自动查新版，弹窗点立即升级软件里下载校验后跳安装页",
-    "使用说明页可手动检查升级"
+    "全球台：20778台按国家选台，电视/FAST/电台分清",
+    "六地官网台单独分类，官网直播页应用内打开",
+    "滑掉就关闭：最近任务往上滑掉，声音停、通知消失"
    ]
   }
  }
