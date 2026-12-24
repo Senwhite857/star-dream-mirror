@@ -1,0 +1,37 @@
+{
+  "apps": {
+    "stardream": {
+      "name": "Star Dream",
+      "version": "1.82",
+      "versionCode": 83,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.82/StarDream-v1.82.apk",
+      "sha256": "27c33a6a499c920a52d2f13f0161106e16e8259cb89a8f707fefcf08987d6e3f",
+      "notes": [
+        "软件自己升级：打开自动查新版，弹窗点立即升级软件里下载校验后跳安装页",
+        "主页外置同步收藏按钮：点按一键同步，长按看钥匙",
+        "设置与关于页可手动检查升级"
+      ]
+    },
+    "unichat": {
+      "name": "UniChat",
+      "version": "2.08",
+      "versionCode": 109,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/unichat-v2.08/UniChat-v2.08.apk",
+      "sha256": "bc8a7149be6ca63333a9b722417308d1a7bb97d1a563f5c48e408d2cebf82868",
+      "notes": [
+        "欧易授权直达、扫码付款、手势钱包修复"
+      ]
+    },
+    "novamedia": {
+      "name": "Nova Media",
+      "version": "1.32",
+      "versionCode": 33,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.32/NovaMedia-v1.32.apk",
+      "sha256": "88b888950752a228f4ffcc7114055f7017186c99dd8e71692690f5d3851d4b41",
+      "notes": [
+        "软件自己升级：打开自动查新版，弹窗点立即升级软件里下载校验后跳安装页",
+        "使用说明页可手动检查升级"
+      ]
+    }
+  }
+}
