@@ -2,13 +2,13 @@
  "apps": {
   "stardream": {
    "name": "Star Dream",
-   "version": "1.85",
-   "versionCode": 86,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.85/StarDream-v1.85.apk",
-   "sha256": "f9aa0ccb3b5309d4e5238f7f3620999e089f765da813253917b01c9aebd2d6e7",
+   "version": "1.86",
+   "versionCode": 87,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.86/StarDream-v1.86.apk",
+   "sha256": "b1fdaa58a3807131a70b156980fe822e109fdc54c244c3e07a3bd3ec042fc368",
    "notes": [
-    "模型中心改列表显示：文本翻译1号咱们服务器Hy-MT3网络模型（默认免下载）",
-    "语音识别1号SenseVoice推荐，Qwen3排最后，不再显示下载地址串"
+    "翻译跟上语音：草稿Google先出字咱们服务器对冲，定稿服务器先翻",
+    "模型中心列表显示，1号咱们服务器Hy-MT3"
    ]
   },
   "unichat": {
@@ -26,13 +26,13 @@
   },
   "novamedia": {
    "name": "Nova Media",
-   "version": "1.37",
-   "versionCode": 38,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.37/NovaMedia-v1.37.apk",
-   "sha256": "8bb1ebd216e2e2b6fb53042e893fe913f395f6bc283df21d0fd90f8e871cadbe",
+   "version": "1.38",
+   "versionCode": 39,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.38/NovaMedia-v1.38.apk",
+   "sha256": "68fd2c6122363c319c17d146c16cfb3696ca58689956c401ec0b403e72fd6c70",
    "notes": [
-    "模型中心改列表显示：文本翻译1号咱们服务器Hy-MT3网络模型（默认免下载）",
-    "语音识别1号SenseVoice推荐，Qwen3排最后，不再显示下载地址串"
+    "翻译跟上语音：草稿Google先出字咱们服务器对冲，定稿服务器先翻",
+    "模型中心列表显示，1号咱们服务器Hy-MT3"
    ]
   },
   "novanovel": {
