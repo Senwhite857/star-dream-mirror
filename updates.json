@@ -28,12 +28,14 @@
   },
   "novamedia": {
    "name": "Nova Media",
-   "version": "1.40",
-   "versionCode": 41,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.40/NovaMedia-v1.40.apk",
-   "sha256": "a4ee776ecf8f84582016e009674e83080ddd96c9fc5a52c76daabf9fa7a8a9b2",
+   "version": "1.41",
+   "versionCode": 42,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.41/NovaMedia-v1.41.apk",
+   "sha256": "1a0ba9e08aa8ea908eafeb1221e741002f0c4c9b977f0810b645383a0d8cb240",
    "notes": [
-    "服务器语音带语言锁定"
+    "升级包只下载一次，权限开完接着装",
+    "开完允许安装返回就自动打开安装页",
+    "自动查升级6小时一次，清单多线路"
    ]
   },
   "novanovel": {
