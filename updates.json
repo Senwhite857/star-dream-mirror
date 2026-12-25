@@ -2,13 +2,13 @@
  "apps": {
   "stardream": {
    "name": "Star Dream",
-   "version": "1.83",
-   "versionCode": 84,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.83/StarDream-v1.83.apk",
-   "sha256": "567e5449fe0d3892deeaccc0e593b52e66e003d88eda674e3c1f72aaae4521d0",
+   "version": "1.84",
+   "versionCode": 85,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.84/StarDream-v1.84.apk",
+   "sha256": "0b744f90f568588c90108d3c5ae5242c37f0e860e5d2c29778c9c3bc1fdd2269",
    "notes": [
-    "下载列表按类型分：APK点一下安装、合并视频才显示合成视频、压缩包文档点一下打开",
-    "下载页顶部文件管理不再截断，已下载完成不再显示0.0KB/s"
+    "AI字幕/播放器翻译默认咱们自己的Star Dream服务器Hy-MT3（102种语言），升级自动切一次",
+    "服务器连不上自动回退Google/MyMemory不吞句"
    ]
   },
   "unichat": {
@@ -26,15 +26,13 @@
   },
   "novamedia": {
    "name": "Nova Media",
-   "version": "1.35",
-   "versionCode": 36,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.35/NovaMedia-v1.35.apk",
-   "sha256": "f93dc6fdb59823edd5bae00a521aada9147948272c4675c32887c5fa4ccf02d7",
+   "version": "1.36",
+   "versionCode": 37,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.36/NovaMedia-v1.36.apk",
+   "sha256": "9fd7c057cb8ddd09b2edb36e7fde939d80523c0b21c7bae7f87c430fa06cbe6a",
    "notes": [
-    "电台不再混进电视列表，电视/广播分开：选电视只出电视台和FAST，选广播只出电台",
-    "没有直链的不要：只显示直链可播的台，点开app里直接播",
-    "新图标：地球金耳机",
-    "滑掉就关闭：最近任务往上滑掉，声音停、通知消失"
+    "AI字幕翻译默认咱们自己的Star Dream服务器Hy-MT3（102种语言），升级自动切一次",
+    "服务器连不上自动回退Google/MyMemory"
    ]
   },
   "novanovel": {
