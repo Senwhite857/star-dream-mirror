@@ -1,67 +1,65 @@
 {
- "apps": {
-  "stardream": {
-   "name": "Star Dream",
-   "version": "1.99",
-   "versionCode": 100,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.99/StarDream-v1.99.apk",
-   "sha256": "9a9733e2ed17623be322822eda6900dd4c0f335dccadf88a22f216716e2a91f4",
-   "notes": [
-    "主页添加的网站接到收藏夹，现有的自动补齐",
-    "同步收藏时主页网站一起加密同步，换机点同步都回来",
-    "自动升级检查更勤、清单多线路",
-    "升级包下载一次，权限开完回来自动打开安装页，不重复下载"
-   ]
-  },
-  "unichat": {
-   "name": "UniChat",
-   "version": "2.09",
-   "versionCode": 110,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/unichat-v2.09/UniChat-v2.09.apk",
-   "sha256": "d949b7e64d53457487f012648087a6409d32f553c0416a7adb9299c2fd9185a3",
-   "notes": [
-    "机器人聊天☰菜单按钮",
-    "管理bot自动内置不用添加",
-    "定位修复不再卡住",
-    "软件自升级"
-   ]
-  },
-  "novamedia": {
-   "name": "Nova Media",
-   "version": "1.41",
-   "versionCode": 42,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.41/NovaMedia-v1.41.apk",
-   "sha256": "1a0ba9e08aa8ea908eafeb1221e741002f0c4c9b977f0810b645383a0d8cb240",
-   "notes": [
-    "升级包只下载一次，权限开完接着装",
-    "开完允许安装返回就自动打开安装页",
-    "自动查升级6小时一次，清单多线路"
-   ]
-  },
-  "novanovel": {
-   "name": "Nova Novel",
-   "version": "2.22",
-   "versionCode": 33,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novanovel-v2.22/NovaNovel-v2.22.apk",
-   "sha256": "3522ed7b20c9c60de34019e362aba8d962d9e86f72db411b6fa77d02a9437750",
-   "notes": [
-    "软件自带升级：打开自动查新版，软件里下载校验后跳安装页",
-    "滑掉就关闭：最近任务上滑，听书停、通知清",
-    "小说同步修复：同日改章也能同步到新版",
-    "阅读页按钮优化：顶栏简洁，听书栏等高同风格，标题无大黄块"
-   ]
-  },
-  "starlink": {
-   "name": "Star Link",
-   "version": "1.4",
-   "versionCode": 4000005,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.4/StarLink-v1.4.apk",
-   "sha256": "4b5656e4293c90c788ea5e241d7e9a2bd0841700681f0487ad1282619f04b859",
-   "notes": [
-    "滑掉即关闭：上滑掉真断VPN清通知",
-    "图标换金色星球",
-    "新增自升级：下载一次，权限开完回来自动装"
-   ]
+  "apps": {
+    "stardream": {
+      "name": "Star Dream",
+      "version": "2.00",
+      "versionCode": 101,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.00/StarDream-v2.00.apk",
+      "sha256": "af0e8238dc7bfd09372026e3001379780afe78e23effb885cfd62ae2ca575318",
+      "notes": [
+        "内部播放时自动暂停并静音网页里的视频/音频，只留内部一个声音，不再双播",
+        "内部播放期间网页端不会自己恢复，退出后不自动播，手动点才播"
+      ]
+    },
+    "unichat": {
+      "name": "UniChat",
+      "version": "2.09",
+      "versionCode": 110,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/unichat-v2.09/UniChat-v2.09.apk",
+      "sha256": "d949b7e64d53457487f012648087a6409d32f553c0416a7adb9299c2fd9185a3",
+      "notes": [
+        "机器人聊天☰菜单按钮",
+        "管理bot自动内置不用添加",
+        "定位修复不再卡住",
+        "软件自升级"
+      ]
+    },
+    "novamedia": {
+      "name": "Nova Media",
+      "version": "1.41",
+      "versionCode": 42,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.41/NovaMedia-v1.41.apk",
+      "sha256": "1a0ba9e08aa8ea908eafeb1221e741002f0c4c9b977f0810b645383a0d8cb240",
+      "notes": [
+        "升级包只下载一次，权限开完接着装",
+        "开完允许安装返回就自动打开安装页",
+        "自动查升级6小时一次，清单多线路"
+      ]
+    },
+    "novanovel": {
+      "name": "Nova Novel",
+      "version": "2.22",
+      "versionCode": 33,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novanovel-v2.22/NovaNovel-v2.22.apk",
+      "sha256": "3522ed7b20c9c60de34019e362aba8d962d9e86f72db411b6fa77d02a9437750",
+      "notes": [
+        "软件自带升级：打开自动查新版，软件里下载校验后跳安装页",
+        "滑掉就关闭：最近任务上滑，听书停、通知清",
+        "小说同步修复：同日改章也能同步到新版",
+        "阅读页按钮优化：顶栏简洁，听书栏等高同风格，标题无大黄块"
+      ]
+    },
+    "starlink": {
+      "name": "Star Link",
+      "version": "1.4",
+      "versionCode": 4000005,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.4/StarLink-v1.4.apk",
+      "sha256": "4b5656e4293c90c788ea5e241d7e9a2bd0841700681f0487ad1282619f04b859",
+      "notes": [
+        "滑掉即关闭：上滑掉真断VPN清通知",
+        "图标换金色星球",
+        "新增自升级：下载一次，权限开完回来自动装"
+      ]
+    }
   }
- }
 }
