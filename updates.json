@@ -50,6 +50,18 @@
     "小说同步修复：同日改章也能同步到新版",
     "阅读页按钮优化：顶栏简洁，听书栏等高同风格，标题无大黄块"
    ]
+  },
+  "starlink": {
+   "name": "Star Link",
+   "version": "1.4",
+   "versionCode": 4000005,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.4/StarLink-v1.4.apk",
+   "sha256": "4b5656e4293c90c788ea5e241d7e9a2bd0841700681f0487ad1282619f04b859",
+   "notes": [
+    "滑掉即关闭：上滑掉真断VPN清通知",
+    "图标换金色星球",
+    "新增自升级：下载一次，权限开完回来自动装"
+   ]
   }
  }
 }
