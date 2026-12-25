@@ -2,13 +2,13 @@
  "apps": {
   "stardream": {
    "name": "Star Dream",
-   "version": "1.92",
-   "versionCode": 93,
-   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.92/StarDream-v1.92.apk",
-   "sha256": "8de1b927d174200694ea28bb82f1dbb1ef74c8755e4e163c4119920936ee25c6",
+   "version": "1.94",
+   "versionCode": 95,
+   "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v1.94/StarDream-v1.94.apk",
+   "sha256": "5ab0a88f79a12cc574c0f6f4661a4899bea0292ad3ad1f5012911fad05060eb8",
    "notes": [
-    "幕按钮显示锁定语言，服务器语音同锁",
-    "菜单列表一行，模型中心齐全"
+    "下载重定向保Range，多线程续传进度真生效",
+    "幕锁定语言，服务器语音同锁"
    ]
   },
   "unichat": {
