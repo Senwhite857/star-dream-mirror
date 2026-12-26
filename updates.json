@@ -74,14 +74,14 @@
     },
     "novashot": {
       "name": "Nova Shot",
-      "version": "1.5",
-      "versionCode": 6,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novashot-v1.5/NovaShot-v1.5.apk",
-      "sha256": "b7970474cfea1158df1b91ddd74706bf0524670233c9012f370f6d585c990137",
+      "version": "1.6",
+      "versionCode": 7,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novashot-v1.6/NovaShot-v1.6.apk",
+      "sha256": "ffe3f7d109c2f2c8c86798281437ec7c15a2f7184af3069c14a093281142764b",
       "notes": [
-        "新增下拉栏截屏磁贴，软件里点③一键添加到下拉栏置顶",
-        "悬浮球通知不再被折叠压在下拉栏最下面",
-        "新增软件自升级"
+        "截屏提速：点磁贴/通知/悬浮球立刻震动闪屏出预览，直接保存整屏",
+        "最新帧缓存，静态画面不用等；保存改快速JPEG",
+        "下拉磁贴拖到最前面四个，下拉第一屏就能点"
       ]
     }
   }
