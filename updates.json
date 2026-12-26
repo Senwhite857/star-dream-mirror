@@ -2,14 +2,14 @@
   "apps": {
     "stardream": {
       "name": "Star Dream",
-      "version": "2.03",
-      "versionCode": 104,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.03/StarDream-v2.03.apk",
-      "sha256": "7d90f7129ed8ec725483edc1faf440d31743e5b13b26ef903a16b9b931781058",
+      "version": "2.04",
+      "versionCode": 105,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.04/StarDream-v2.04.apk",
+      "sha256": "456942c21efd03b85000501f66a945cd0b1d37e2dd2a475a19d779b6aa329c95",
       "notes": [
-        "弹窗文字对比度修复，白天黑夜都看得清",
-        "下载按钮改主题色正常高度，不再亮绿大块",
-        "所有弹窗统一跟随白天/黑夜主题"
+        "压缩下载改硬件编解码+GPU直通，长视频压缩快很多",
+        "压缩状态显示预计剩余，太慢提示改下原画",
+        "分片下载并发提高，链接过期自动刷新续传"
       ]
     },
     "unichat": {
