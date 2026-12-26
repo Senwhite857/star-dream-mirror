@@ -50,14 +50,15 @@
     },
     "starlink": {
       "name": "Star Link",
-      "version": "1.4",
-      "versionCode": 4000005,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.4/StarLink-v1.4.apk",
-      "sha256": "4b5656e4293c90c788ea5e241d7e9a2bd0841700681f0487ad1282619f04b859",
+      "version": "1.5",
+      "versionCode": 4000006,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.5/StarLink-v1.5.apk",
+      "sha256": "714864ca287bcf322efaac5ad13636b92941d19e9c0f65125d78459fc612bf4e",
       "notes": [
-        "滑掉即关闭：上滑掉真断VPN清通知",
-        "图标换金色星球",
-        "新增自升级：下载一次，权限开完回来自动装"
+        "修DNS：节点连上但网页打不开（域名解析失败）",
+        "本地DNS默认开，加密DoH多路备用并行查询",
+        "自快真验证：查通github域名才算连接成功",
+        "覆盖安装自动迁移旧设置"
       ]
     },
     "novakeyboard": {
