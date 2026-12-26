@@ -2,13 +2,14 @@
   "apps": {
     "stardream": {
       "name": "Star Dream",
-      "version": "2.08",
-      "versionCode": 109,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.08/StarDream-v2.08.apk",
-      "sha256": "372c1ffa8e384957dadd31571d1d038091e9a957e2ed88ccda699be4ca7c7538",
+      "version": "2.09",
+      "versionCode": 110,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.09/StarDream-v2.09.apk",
+      "sha256": "4a1ccc352a3cde8c160e685d64b556737d2fa8063144b5fc246d21369df0f668",
       "notes": [
-        "下载好的视频在文件管理器点开，打开方式里有 Star Dream，选它直接内置播放",
-        "下载列表点已下载视频直接播放"
+        "浏览器下载文件任务立刻进下载列表，刚下完的在下载中页留1小时点一下打开",
+        "链接过期提示回原页面重新点下载",
+        "菜单关闭软件挪到最下面，菜单顺序设置里长按拖动自己排"
       ]
     },
     "unichat": {
