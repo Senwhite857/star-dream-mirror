@@ -71,6 +71,18 @@
         "点∨展开多行候选面板找生僻字，返回收起",
         "新增软件自升级，设置里检查升级"
       ]
+    },
+    "novashot": {
+      "name": "Nova Shot",
+      "version": "1.5",
+      "versionCode": 6,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novashot-v1.5/NovaShot-v1.5.apk",
+      "sha256": "b7970474cfea1158df1b91ddd74706bf0524670233c9012f370f6d585c990137",
+      "notes": [
+        "新增下拉栏截屏磁贴，软件里点③一键添加到下拉栏置顶",
+        "悬浮球通知不再被折叠压在下拉栏最下面",
+        "新增软件自升级"
+      ]
     }
   }
 }
