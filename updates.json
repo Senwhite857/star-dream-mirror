@@ -2,14 +2,13 @@
   "apps": {
     "stardream": {
       "name": "Star Dream",
-      "version": "2.09",
-      "versionCode": 110,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.09/StarDream-v2.09.apk",
-      "sha256": "4a1ccc352a3cde8c160e685d64b556737d2fa8063144b5fc246d21369df0f668",
+      "version": "2.10",
+      "versionCode": 111,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.10/StarDream-v2.10.apk",
+      "sha256": "73bd4e10f4e685c449544afb20a612d029d4196147ce2dab162cfe18682b7408",
       "notes": [
-        "浏览器下载文件任务立刻进下载列表，刚下完的在下载中页留1小时点一下打开",
-        "链接过期提示回原页面重新点下载",
-        "菜单关闭软件挪到最下面，菜单顺序设置里长按拖动自己排"
+        "打开菜单长按任意一行拖动换位置，松手保存重启不丢",
+        "菜单全部项目都能拖，设置里菜单顺序与菜单同步，以前排好的不重置"
       ]
     },
     "unichat": {
