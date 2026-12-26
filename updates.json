@@ -60,6 +60,18 @@
         "图标换金色星球",
         "新增自升级：下载一次，权限开完回来自动装"
       ]
+    },
+    "novakeyboard": {
+      "name": "Nova Keyboard",
+      "version": "1.33",
+      "versionCode": 34,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novakeyboard-v1.33/NovaKeyboard-v1.33.apk",
+      "sha256": "04bfbe34d0bcfecf50359420ce7b52199d78a7db00517de6e45324fdc46d7d05",
+      "notes": [
+        "候选栏左右拖动翻看更多候选，不再误选字上屏，轻点才选字",
+        "点∨展开多行候选面板找生僻字，返回收起",
+        "新增软件自升级，设置里检查升级"
+      ]
     }
   }
 }
