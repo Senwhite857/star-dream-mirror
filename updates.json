@@ -81,6 +81,18 @@
         "最新帧缓存，静态画面不用等；保存改快速JPEG",
         "下拉磁贴拖到最前面四个，下拉第一屏就能点"
       ]
+    },
+    "marksix": {
+      "name": "Mark Six",
+      "version": "3.19",
+      "versionCode": 40,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.19/MarkSix-v3.19.apk",
+      "sha256": "f1546dc0dd726a9ac642e9ec05644f7cf424169208c595f60e3179a490086805",
+      "notes": [
+        "新增模拟盘口：虚拟积分，特码/生肖/波色/大小单双/合肖/平码，注单按真实开奖结算",
+        "诗句改模棱两可四句，不解密，自己想",
+        "底部改首页/盘口/预测/我的；滑掉就关闭；软件自升级"
+      ]
     }
   }
 }
