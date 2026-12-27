@@ -2,13 +2,14 @@
   "apps": {
     "stardream": {
       "name": "Star Dream",
-      "version": "2.10",
-      "versionCode": 111,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.10/StarDream-v2.10.apk",
-      "sha256": "73bd4e10f4e685c449544afb20a612d029d4196147ce2dab162cfe18682b7408",
+      "version": "2.11",
+      "versionCode": 112,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.11/StarDream-v2.11.apk",
+      "sha256": "d493b6cbe161c0b25fa5718fa7ea01892ace4bc1b954e7a7be86f3d3c858f61d",
       "notes": [
-        "打开菜单长按任意一行拖动换位置，松手保存重启不丢",
-        "菜单全部项目都能拖，设置里菜单顺序与菜单同步，以前排好的不重置"
+        "修压缩档压完还是1.5GB：恒定码率锁死目标大小",
+        "压完验收，超标自动降码率重压，没变小保留原画如实提示",
+        "下载列表显示原大小到压缩后大小"
       ]
     },
     "unichat": {
