@@ -50,15 +50,14 @@
     },
     "starlink": {
       "name": "Star Link",
-      "version": "1.6",
-      "versionCode": 4000007,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.6/StarLink-v1.6.apk",
-      "sha256": "7edfea45deb15ada6135120a661291715a313f37739633bff3643ed164d4954b",
+      "version": "1.7",
+      "versionCode": 4000008,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.7/StarLink-v1.7.apk",
+      "sha256": "c461446385654bc730bfc5212f378f1bdd23cd73ec9c54e1307fb0c8b153a85b",
       "notes": [
-        "新增分应用分流：主界面点「分流」，每个应用单独选直连/自快/任意节点",
-        "最多同时用4个不同节点，其他应用也可单独定",
-        "开分流自动切换Xray TUN，关掉一键切回原来方式",
-        "DNS保持本地DNS+加密DoH多路备用"
+        "修复分应用分流连不上：先阻断UDP/443让浏览器退回TCP",
+        "开分流强制嗅探、MTU上限1400防分片",
+        "分流设置不变，覆盖安装后返回主界面自动重连"
       ]
     },
     "novakeyboard": {
