@@ -70,13 +70,13 @@
     },
     "novashot": {
       "name": "Nova Shot",
-      "version": "1.9",
-      "versionCode": 10,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novashot-v1.9/NovaShot-v1.9.apk",
-      "sha256": "5df8fa259696ded65863c8d885df87f2f46fd16e4db96600b07ae94ce12b79e0",
+      "version": "1.10",
+      "versionCode": 11,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novashot-v1.10/NovaShot-v1.10.apk",
+      "sha256": "17914c3148df1e916729fcf007893a97be585e2a89041b628b492c04a4650f23",
       "notes": [
-        "一截屏直接进裁剪页面",
-        "去掉录音等不需要的权限"
+        "裁剪页面加写字/文字",
+        "一截屏直接进裁剪页面"
       ]
     },
     "marksix": {
