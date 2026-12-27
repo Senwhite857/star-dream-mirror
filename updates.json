@@ -2,13 +2,14 @@
   "apps": {
     "stardream": {
       "name": "Star Dream",
-      "version": "2.12",
-      "versionCode": 113,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.12/StarDream-v2.12.apk",
-      "sha256": "0cfe52c4a44270e3235a0a96550b18fd1b397e0065c3d798db895442ad8378ab",
+      "version": "2.13",
+      "versionCode": 114,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.13/StarDream-v2.13.apk",
+      "sha256": "1df99d19f1e62e16f50652819e2ccba4df6a62a583a7f53fdc2cdbd83dbbd7b6",
       "notes": [
-        "不用等下完：选档标预计压后大小，下载中列表显示预计压后大小",
-        "下载位置能选：Download/muse、Download、视频、音乐或自选文件夹，记住选择"
+        "修通知在下、下载列表没有任务",
+        "设置里加下载位置",
+        "删掉没用的回到主页"
       ]
     },
     "unichat": {
