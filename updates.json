@@ -50,14 +50,14 @@
     },
     "starlink": {
       "name": "Star Link",
-      "version": "1.8",
-      "versionCode": 4000009,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.8/StarLink-v1.8.apk",
-      "sha256": "4d0a1f94f24d476a75ea9f3b482b56e552477ee32e85ef3c26b69434b25a9692",
+      "version": "1.9",
+      "versionCode": 4000010,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.9/StarLink-v1.9.apk",
+      "sha256": "61965c259a6a4cb4e9276cd487f85b7c8508afff68104f3ec252494557ccdd52",
       "notes": [
-        "改分流返回主界面自动重连，不用再手动点",
-        "未连接播放钮改绿色并明示点它连接",
-        "连接过程显示连接中，失败自动回到未连接"
+        "分流应用识别重试，解决规则不命中",
+        "分流页显示每个应用UID，日志可见识别结果",
+        "指定节点死了自动回落主节点，不再打不开网页"
       ]
     },
     "novakeyboard": {
