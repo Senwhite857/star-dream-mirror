@@ -51,13 +51,13 @@
     },
     "starlink": {
       "name": "Star Link",
-      "version": "1.11",
-      "versionCode": 4000012,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.11/StarLink-v1.11.apk",
-      "sha256": "e33991b957dd281dbae6edea8bcc32b13f3041211fde0e5c078ddbf970637748",
+      "version": "1.12",
+      "versionCode": 4000013,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.12/StarLink-v1.12.apk",
+      "sha256": "d99287a81f8ef80b7169f536e1d5924765bfe5eecc2bc2f99d4c6944de1642d9",
       "notes": [
-        "修复升级按钮：清单多加两个源，下载多加镜像兜底",
-        "打开五按钮全灰OFF，开关式连锁连接，分流长按设置"
+        "自快改全部节点同时测速，选延迟最低自动连接",
+        "连上真验证流量和DNS，不通自动换次低节点"
       ]
     },
     "novakeyboard": {
