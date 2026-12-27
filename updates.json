@@ -61,14 +61,13 @@
     },
     "novakeyboard": {
       "name": "Nova Keyboard",
-      "version": "1.33",
-      "versionCode": 34,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novakeyboard-v1.33/NovaKeyboard-v1.33.apk",
-      "sha256": "04bfbe34d0bcfecf50359420ce7b52199d78a7db00517de6e45324fdc46d7d05",
+      "version": "1.34",
+      "versionCode": 35,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novakeyboard-v1.34/NovaKeyboard-v1.34.apk",
+      "sha256": "d523c4f8c245ce07f54715e30a0ba599f6e3e1b5a757f51883b7ef450d4542a0",
       "notes": [
-        "候选栏左右拖动翻看更多候选，不再误选字上屏，轻点才选字",
-        "点∨展开多行候选面板找生僻字，返回收起",
-        "新增软件自升级，设置里检查升级"
+        "记忆只保留最多三个字的词，超过三个字的不记",
+        "旧的长记录自动清掉"
       ]
     },
     "novashot": {
