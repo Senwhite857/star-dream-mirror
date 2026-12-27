@@ -27,13 +27,12 @@
     },
     "novamedia": {
       "name": "Nova Media",
-      "version": "1.42",
-      "versionCode": 43,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.42/NovaMedia-v1.42.apk",
-      "sha256": "db99ca09edf52cc945be3e04e3ff98ed1da19a9bb84bd14875af17b9d820acc8",
+      "version": "1.43",
+      "versionCode": 44,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.43/NovaMedia-v1.43.apk",
+      "sha256": "e1ec76cab8c510bf1c12f7d17ea0f510d18c18813799605a4a51796a78a24037",
       "notes": [
-        "台湾官网台补齐13台、日本官网台5台",
-        "台单小分页+断线重试，数量拉得全"
+        "去掉不需要的权限"
       ]
     },
     "novanovel": {
@@ -62,25 +61,23 @@
     },
     "novakeyboard": {
       "name": "Nova Keyboard",
-      "version": "1.34",
-      "versionCode": 35,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novakeyboard-v1.34/NovaKeyboard-v1.34.apk",
-      "sha256": "d523c4f8c245ce07f54715e30a0ba599f6e3e1b5a757f51883b7ef450d4542a0",
+      "version": "1.35",
+      "versionCode": 36,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novakeyboard-v1.35/NovaKeyboard-v1.35.apk",
+      "sha256": "bd1b845c70a398679ae28c37ed51b3b5d176bc52eca305db58b08a55d0265e2f",
       "notes": [
-        "记忆只保留最多三个字的词，超过三个字的不记",
-        "旧的长记录自动清掉"
+        "去掉不需要的权限"
       ]
     },
     "novashot": {
       "name": "Nova Shot",
-      "version": "1.7",
-      "versionCode": 8,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novashot-v1.7/NovaShot-v1.7.apk",
-      "sha256": "b4bc0d348157aa4de052d9b5441c11fca0ee145ad7ace4018f9b15132aeac14c",
+      "version": "1.9",
+      "versionCode": 10,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novashot-v1.9/NovaShot-v1.9.apk",
+      "sha256": "5df8fa259696ded65863c8d885df87f2f46fd16e4db96600b07ae94ce12b79e0",
       "notes": [
-        "裁剪回来：截屏预览小窗直接有裁剪按钮",
-        "编辑页和长按菜单也能裁剪上一张",
-        "截屏仍直接保存整屏，裁剪另存原图不动"
+        "一截屏直接进裁剪页面",
+        "去掉录音等不需要的权限"
       ]
     },
     "marksix": {
