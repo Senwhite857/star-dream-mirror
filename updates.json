@@ -50,13 +50,13 @@
     },
     "starlink": {
       "name": "Star Link",
-      "version": "1.12",
-      "versionCode": 4000013,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.12/StarLink-v1.12.apk",
-      "sha256": "d99287a81f8ef80b7169f536e1d5924765bfe5eecc2bc2f99d4c6944de1642d9",
+      "version": "1.13",
+      "versionCode": 4000014,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starlink-v1.13/StarLink-v1.13.apk",
+      "sha256": "de0684f7c0607a7cf453c07e270eae8e2e6b0d156754d68dc659a2d71af2b9c1",
       "notes": [
-        "自快改全部节点同时测速，选延迟最低自动连接",
-        "连上真验证流量和DNS，不通自动换次低节点"
+        "修自快选慢节点：列表延迟只是TCP到边缘，CF节点全70多ms真流量差很多",
+        "自快两段：全部同时TCP测速，再真测最低16个，选真延迟最低连接"
       ]
     },
     "novakeyboard": {
