@@ -81,14 +81,14 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.19",
-      "versionCode": 40,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.19/MarkSix-v3.19.apk",
-      "sha256": "f1546dc0dd726a9ac642e9ec05644f7cf424169208c595f60e3179a490086805",
+      "version": "3.20",
+      "versionCode": 41,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.20/MarkSix-v3.20.apk",
+      "sha256": "82f3ab497cdf7afd481cd1e8e5dbd105cf9b254a5eee0033f4129bcbb6742836",
       "notes": [
-        "新增模拟盘口：虚拟积分，特码/生肖/波色/大小单双/合肖/平码，注单按真实开奖结算",
-        "诗句改模棱两可四句，不解密，自己想",
-        "底部改首页/盘口/预测/我的；滑掉就关闭；软件自升级"
+        "按资料站改版：首页八个栏目卡片，历史中错都显示、覆盖率标注",
+        "下一期预测改叫玄机诗，形式轮换不解密，每期一张自制配图",
+        "模拟盘口赔率调特码47倍、生肖11.6倍；新手说明加玩法图文"
       ]
     }
   }
