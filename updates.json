@@ -141,12 +141,13 @@
     },
     "novafiles": {
       "name": "Nova Files",
-      "version": "1.18",
-      "versionCode": 19,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novafiles-v1.18/NovaFiles-v1.18.apk",
-      "sha256": "658f2a55473fc84328f69ac666a8a2317a27c07efe690137a7743e12eeb72fef",
+      "version": "1.19",
+      "versionCode": 20,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novafiles-v1.19/NovaFiles-v1.19.apk",
+      "sha256": "fc408194fa81c62543e568a0003cac3c839a48573aece9b0f62d33011c50a1ee",
       "notes": [
-        "支持 Star Remote 调用选 APK 推电视"
+        "识别U盘/外部存储，主页U盘卡",
+        "插拔U盘自动刷新，兼容安卓6电视"
       ]
     }
   }
