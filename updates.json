@@ -125,13 +125,12 @@
     },
     "starreceiver": {
       "name": "Star Receiver",
-      "version": "1.5",
-      "versionCode": 6,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starreceiver-v1.5/StarReceiver-v1.5.apk",
-      "sha256": "791d587f026db986eb92c2734021f1fffd78b85fce4846a4dccd41d3755df223",
+      "version": "1.6",
+      "versionCode": 7,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starreceiver-v1.6/StarReceiver-v1.6.apk",
+      "sha256": "8b54d3ae6c46e16afec03ffe0a19d16d4800a5a8fcea94cdfd0ba0b59a52c40e",
       "notes": [
-        "安卓6兼容target28旧工具打包",
-        "推应用全屏确认光标免悬浮窗"
+        "虚拟鼠标增强：悬停聚焦、长按、按位置滚轮，安卓7+真手势点击"
       ]
     },
     "novafiles": {
