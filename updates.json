@@ -80,16 +80,14 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.25",
-      "versionCode": 46,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.25/MarkSix-v3.25.apk",
-      "sha256": "5a7e92c4d99acc476d066606d9a47b898830018a7a7221f6ac666e4f62e2223b",
+      "version": "3.26",
+      "versionCode": 47,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.26/MarkSix-v3.26.apk",
+      "sha256": "770899d7066477280dedbb12451a5fd2485f6be8a9cb2650edb0f2565c371b5c",
       "notes": [
-        "玄机诗四句七言36首",
-        "2027表列对齐",
-        "生肖手写体无波色",
-        "删代表号码框",
-        "加日志"
+        "生肖字换清楚手写体",
+        "一波四码波色随机选",
+        "波色圆球放数字前面同一行"
       ]
     },
     "starformat": {
