@@ -25,12 +25,12 @@
     },
     "novamedia": {
       "name": "Nova Media",
-      "version": "1.43",
-      "versionCode": 44,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.43/NovaMedia-v1.43.apk",
-      "sha256": "e1ec76cab8c510bf1c12f7d17ea0f510d18c18813799605a4a51796a78a24037",
+      "version": "1.44",
+      "versionCode": 45,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamedia-v1.44/NovaMedia-v1.44.apk",
+      "sha256": "d5e12057d9f88de1d3d11ae5e80c1faf26493d0fbffc88e4aac0aaa0748a497c",
       "notes": [
-        "去掉不需要的权限"
+        "加Workers AI翻译，默认不变"
       ]
     },
     "novanovel": {
