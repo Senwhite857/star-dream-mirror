@@ -118,13 +118,12 @@
     },
     "starremote": {
       "name": "Star Remote",
-      "version": "1.0",
-      "versionCode": 1,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.0/StarRemote-v1.0.apk",
-      "sha256": "0433f712098a168f9b5ebb5ee4ac5714346d27be26388f811b01796c3691df7b",
+      "version": "1.1",
+      "versionCode": 2,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.1/StarRemote-v1.1.apk",
+      "sha256": "0a46416cb25b68f9d778212cb0c444875ad77dcbdfac0939d9dec7a25a5d6149",
       "notes": [
-        "独立手机遥控，鸭子图标",
-        "扫码安全配对，加密遥控"
+        "鸭子图标完整显示不裁切"
       ]
     }
   }
