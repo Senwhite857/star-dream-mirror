@@ -115,12 +115,12 @@
     },
     "starremote": {
       "name": "Star Remote",
-      "version": "1.7",
-      "versionCode": 8,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.7/StarRemote-v1.7.apk",
-      "sha256": "490d6afbc4353561c53445ee585d05f08bb1097e55095f607756f9abea0a0e01",
+      "version": "1.8",
+      "versionCode": 9,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.8/StarRemote-v1.8.apk",
+      "sha256": "f3e820a686b41e74100f5f95dc921ce85a2286a87b2c683a7b77e68ddd8598e8",
       "notes": [
-        "遥控器图标换 sen 新鸭子图"
+        "鼠标加长按/双击按钮，提示电视先开无障碍"
       ]
     },
     "starreceiver": {
