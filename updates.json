@@ -80,19 +80,16 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.24",
-      "versionCode": 45,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.24/MarkSix-v3.24.apk",
-      "sha256": "77b31ae3833c59dd0c190f5f60c2538b801e6dddc4febca73209f750e688a0e2",
+      "version": "3.25",
+      "versionCode": 46,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.25/MarkSix-v3.25.apk",
+      "sha256": "5a7e92c4d99acc476d066606d9a47b898830018a7a7221f6ac666e4f62e2223b",
       "notes": [
-        "2027表按规律排",
-        "栏目黄色描述全删",
-        "10码两行不裁切",
-        "图表标签防重叠",
-        "玄机诗一句俗话",
-        "波色俗话讲规律",
-        "自选号码居中",
-        "选玩法正规图标"
+        "玄机诗四句七言36首",
+        "2027表列对齐",
+        "生肖手写体无波色",
+        "删代表号码框",
+        "加日志"
       ]
     }
   }
