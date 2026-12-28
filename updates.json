@@ -141,13 +141,13 @@
     },
     "novafiles": {
       "name": "Nova Files",
-      "version": "1.19",
-      "versionCode": 20,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novafiles-v1.19/NovaFiles-v1.19.apk",
-      "sha256": "fc408194fa81c62543e568a0003cac3c839a48573aece9b0f62d33011c50a1ee",
+      "version": "1.20",
+      "versionCode": 21,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novafiles-v1.20/NovaFiles-v1.20.apk",
+      "sha256": "5fdf2fd40ebc9f196405dcdbfcb59064e80a7cd70d732c2d2c1ccb33f6c12bce",
       "notes": [
-        "识别U盘/外部存储，主页U盘卡",
-        "插拔U盘自动刷新，兼容安卓6电视"
+        "安卓6电视安装修复：v1+v2签名",
+        "识别U盘/外部存储"
       ]
     },
     "startv": {
