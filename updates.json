@@ -2,12 +2,12 @@
   "apps": {
     "stardream": {
       "name": "Star Dream",
-      "version": "2.16",
-      "versionCode": 117,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.16/StarDream-v2.16.apk",
-      "sha256": "de8121346129ad1346b9ee3e1ef3e3045f0297a30c9c9d7f1417c2594675b636",
+      "version": "2.17",
+      "versionCode": 118,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.17/StarDream-v2.17.apk",
+      "sha256": "66dba156e5be1e1389daa3cd1f4e3576cd97486d13f4071189bdb1f83d87cf33",
       "notes": [
-        "Media3 Transformer硬编满速压缩，失败退回旧管线"
+        "压缩失败自动退旧管线+失败原因进日志保留原画；下载行等高两行全显示速度百分比已下/约总大小分片压缩预计；文件名用真文件名；直链探时长显示总预计"
       ]
     },
     "unichat": {
