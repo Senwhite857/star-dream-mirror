@@ -91,6 +91,19 @@
         "删代表号码框",
         "加日志"
       ]
+    },
+    "starformat": {
+      "name": "Star Format",
+      "version": "1.0",
+      "versionCode": 1,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starformat-v1.0/StarFormat-v1.0.apk",
+      "sha256": "e2c18d68a143fa12fca90e5712c3dbf504e3314961764e90e881dd5cd344859a",
+      "notes": [
+        "八个功能：视频压缩/格式转换/提取音频/图片压缩/转GIF/视频剪切/合并视频/文件压缩",
+        "输出位置可选并记住",
+        "同时多任务队列",
+        "日志"
+      ]
     }
   }
 }
