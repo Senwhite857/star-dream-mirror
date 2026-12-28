@@ -80,13 +80,15 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.21",
-      "versionCode": 42,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.21/MarkSix-v3.21.apk",
-      "sha256": "312f1843affd84e451255eadb88dc47c0d351bce4ac9efc5242cadaffe5e51d1",
+      "version": "3.22",
+      "versionCode": 43,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.22/MarkSix-v3.22.apk",
+      "sha256": "026aa432c184174b441a9d501a9ae608e33c6e39cdb5cd90018a9756bd072bf8",
       "notes": [
-        "预测改10个特码，历史成功率按10码重算，覆盖10/49约20.4%",
-        "玄机图去掉，只留玄机诗文字"
+        "说明书形式章节：号码/波色/生肖/栏目/中没中",
+        "栏目卡居中发财风手写火焰标题，生肖代表号码框",
+        "底部首页/预测/模拟/我的正规线性图标，盘口改名模拟",
+        "图表期号标签防重叠，底部留白防遮挡"
       ]
     }
   }
