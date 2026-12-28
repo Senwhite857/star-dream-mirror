@@ -129,13 +129,13 @@
     },
     "starreceiver": {
       "name": "Star Receiver",
-      "version": "1.4",
-      "versionCode": 5,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starreceiver-v1.4/StarReceiver-v1.4.apk",
-      "sha256": "d81d60846cc357ff79520fc4e792402a7c70ea2dfeb2462cf1abe5d8bc99d05a",
+      "version": "1.5",
+      "versionCode": 6,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starreceiver-v1.5/StarReceiver-v1.5.apk",
+      "sha256": "791d587f026db986eb92c2734021f1fffd78b85fce4846a4dccd41d3755df223",
       "notes": [
-        "推应用全屏确认页",
-        "安卓6光标免悬浮窗"
+        "安卓6兼容target28旧工具打包",
+        "推应用全屏确认光标免悬浮窗"
       ]
     },
     "novafiles": {
