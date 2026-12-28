@@ -2,13 +2,14 @@
   "apps": {
     "stardream": {
       "name": "Star Dream",
-      "version": "2.14",
-      "versionCode": 115,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.14/StarDream-v2.14.apk",
-      "sha256": "186a2bfc1f38660d385af2fb73dd96af4c14b5b327105250c018693de7709465",
+      "version": "2.15",
+      "versionCode": 116,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.15/StarDream-v2.15.apk",
+      "sha256": "5352c086fab812e4ca7859ffd6e3d9723eede0be077de2ca5b4aa04389737f7b",
       "notes": [
-        "修硬编压缩蜗牛：离线压缩批处理满速，不再按播放速度限速",
-        "大小仍恒定码率锁死+压完验收，不会压完又变大"
+        "下载列表点删除直接删除本地文件，不再只删任务留文件",
+        "已下载/文件管理文件行也能点删除",
+        "下载大小显示出来：分片下载显示已下多少"
       ]
     },
     "unichat": {
