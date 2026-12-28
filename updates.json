@@ -80,15 +80,16 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.22",
-      "versionCode": 43,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.22/MarkSix-v3.22.apk",
-      "sha256": "026aa432c184174b441a9d501a9ae608e33c6e39cdb5cd90018a9756bd072bf8",
+      "version": "3.23",
+      "versionCode": 44,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.23/MarkSix-v3.23.apk",
+      "sha256": "df98b13359df41de6021012c8c90938e08b26d8dc3ce30eaa324f1b6f38c6100",
       "notes": [
-        "说明书形式章节：号码/波色/生肖/栏目/中没中",
-        "栏目卡居中发财风手写火焰标题，生肖代表号码框",
-        "底部首页/预测/模拟/我的正规线性图标，盘口改名模拟",
-        "图表期号标签防重叠，底部留白防遮挡"
+        "黄字金边标题去火焰",
+        "期号旁加开奖日期",
+        "删六扇门 家肖野肖",
+        "说明书黑话解释",
+        "主页2027羊年数字代表表"
       ]
     }
   }
