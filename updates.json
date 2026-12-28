@@ -104,6 +104,18 @@
         "同时多任务队列",
         "日志"
       ]
+    },
+    "novamediatv": {
+      "name": "Nova Media TV",
+      "version": "1.0",
+      "versionCode": 1,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamediatv-v1.0/NovaMediaTV-v1.0.apk",
+      "sha256": "7db481b6b6ca468002f37db4f87c50293a7134f38f508e475c4da354fad3916d",
+      "notes": [
+        "小米电视安卓6精简TV版",
+        "手机扫码安全配对遥控",
+        "遥控器方向键选台"
+      ]
     }
   }
 }
