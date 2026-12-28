@@ -80,14 +80,13 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.26",
-      "versionCode": 47,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.26/MarkSix-v3.26.apk",
-      "sha256": "770899d7066477280dedbb12451a5fd2485f6be8a9cb2650edb0f2565c371b5c",
+      "version": "3.27",
+      "versionCode": 48,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.27/MarkSix-v3.27.apk",
+      "sha256": "d12f8231b49e7342c8b8982bd127699e46ae936d8669ee22d75c1213af89f712",
       "notes": [
-        "生肖字换清楚手写体",
-        "一波四码波色随机选",
-        "波色圆球放数字前面同一行"
+        "栏目按民间玩法四栏：猜号10码、猜生肖三肖、猜波色一波四码、猜大小单双",
+        "去平特一肖/六肖18码/四肖/杀肖，栏目名去中特字样"
       ]
     },
     "starformat": {
