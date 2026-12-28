@@ -107,23 +107,24 @@
     },
     "novamediatv": {
       "name": "Nova Media TV",
-      "version": "1.1",
-      "versionCode": 2,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamediatv-v1.1/NovaMediaTV-v1.1.apk",
-      "sha256": "268e3cd2f49eee62c921095d14fa124379e33fc0e5f2c3cfe42aa17f2a9e8e8a",
+      "version": "1.3",
+      "versionCode": 4,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamediatv-v1.3/NovaMediaTV-v1.3.apk",
+      "sha256": "e72f2d039a1e3949872cc9df2cac05bab67f3e18ecaab5a184ebdf98cd7cf91c",
       "notes": [
-        "电视精简版，去遥控入口和相机权限",
-        "手机遥控改独立 Star Remote"
+        "节点VPN订阅内置自动测速",
+        "手机推应用到电视",
+        "开机自启遥控接收"
       ]
     },
     "starremote": {
       "name": "Star Remote",
-      "version": "1.1",
-      "versionCode": 2,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.1/StarRemote-v1.1.apk",
-      "sha256": "0a46416cb25b68f9d778212cb0c444875ad77dcbdfac0939d9dec7a25a5d6149",
+      "version": "1.2",
+      "versionCode": 3,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.2/StarRemote-v1.2.apk",
+      "sha256": "7403555a4a47126e8f7bdfd6f52da4569cf4315b70f3686a8409b04cc5115c25",
       "notes": [
-        "鸭子图标完整显示不裁切"
+        "推应用到电视安装"
       ]
     }
   }
