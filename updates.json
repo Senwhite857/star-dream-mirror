@@ -151,12 +151,12 @@
     },
     "startv": {
       "name": "Star TV",
-      "version": "1.1",
-      "versionCode": 2,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/startv-v1.1/StarTV-v1.1.apk",
-      "sha256": "e5495be3c6eea9036dbadb554c1803e44e45be6fafd782ba71282bd3f0c6c716",
+      "version": "1.2",
+      "versionCode": 3,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/startv-v1.2/StarTV-v1.2.apk",
+      "sha256": "ab56ce0d9fbe38e0a37bf50c13cea19777d928312972370bc8e298d970827f84",
       "notes": [
-        "安卓6电视安装修复：v1+v2签名"
+        "安卓6兼容target28旧工具打包"
       ]
     }
   }
