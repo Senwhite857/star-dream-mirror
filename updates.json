@@ -107,14 +107,24 @@
     },
     "novamediatv": {
       "name": "Nova Media TV",
+      "version": "1.1",
+      "versionCode": 2,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamediatv-v1.1/NovaMediaTV-v1.1.apk",
+      "sha256": "268e3cd2f49eee62c921095d14fa124379e33fc0e5f2c3cfe42aa17f2a9e8e8a",
+      "notes": [
+        "电视精简版，去遥控入口和相机权限",
+        "手机遥控改独立 Star Remote"
+      ]
+    },
+    "starremote": {
+      "name": "Star Remote",
       "version": "1.0",
       "versionCode": 1,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamediatv-v1.0/NovaMediaTV-v1.0.apk",
-      "sha256": "7db481b6b6ca468002f37db4f87c50293a7134f38f508e475c4da354fad3916d",
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.0/StarRemote-v1.0.apk",
+      "sha256": "0433f712098a168f9b5ebb5ee4ac5714346d27be26388f811b01796c3691df7b",
       "notes": [
-        "小米电视安卓6精简TV版",
-        "手机扫码安全配对遥控",
-        "遥控器方向键选台"
+        "独立手机遥控，鸭子图标",
+        "扫码安全配对，加密遥控"
       ]
     }
   }
