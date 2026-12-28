@@ -149,6 +149,18 @@
         "识别U盘/外部存储，主页U盘卡",
         "插拔U盘自动刷新，兼容安卓6电视"
       ]
+    },
+    "startv": {
+      "name": "Star TV",
+      "version": "1.0",
+      "versionCode": 1,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/startv-v1.0/StarTV-v1.0.apk",
+      "sha256": "ea37f629db1f6172ff80c3cbe5b021477c077ccfcc52f88f445917e105757f6e",
+      "notes": [
+        "电视桌面：日期时间天气选城市",
+        "右上角网络选择无线WiFi和有线、设置、背景四图案星空山脉海洋城市",
+        "常用应用最下面左右滑动"
+      ]
     }
   }
 }
