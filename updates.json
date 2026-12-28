@@ -118,12 +118,13 @@
     },
     "starremote": {
       "name": "Star Remote",
-      "version": "1.3",
-      "versionCode": 4,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.3/StarRemote-v1.3.apk",
-      "sha256": "04db04cd3b17fa9b9fa8cae3705896eaa3fa13539fefcc8b7ffa618c12ee28f2",
+      "version": "1.4",
+      "versionCode": 5,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.4/StarRemote-v1.4.apk",
+      "sha256": "615c9bd7b4235ac7708b9275645cba1493e503f546888e81306f0146e8175da9",
       "notes": [
-        "配对对象改电视接收端，需重新配对一次"
+        "新页面外观，文字和方向盘居中",
+        "推应用打开 Nova Files 选 APK"
       ]
     },
     "starreceiver": {
@@ -135,6 +136,16 @@
       "notes": [
         "电视遥控接收端",
         "开机自启、安全配对、接收推app"
+      ]
+    },
+    "novafiles": {
+      "name": "Nova Files",
+      "version": "1.18",
+      "versionCode": 19,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novafiles-v1.18/NovaFiles-v1.18.apk",
+      "sha256": "658f2a55473fc84328f69ac666a8a2317a27c07efe690137a7743e12eeb72fef",
+      "notes": [
+        "支持 Star Remote 调用选 APK 推电视"
       ]
     }
   }
