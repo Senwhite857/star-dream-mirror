@@ -59,14 +59,12 @@
     },
     "novakeyboard": {
       "name": "Star Keyboard",
-      "version": "1.43",
-      "versionCode": 44,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starkeyboard-v1.43/StarKeyboard-v1.43.apk",
-      "sha256": "630944b6bd617da5a6e560e466af98499374c9b4ac0ceb760bb0a6d7e6a512ea",
+      "version": "1.44",
+      "versionCode": 45,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starkeyboard-v1.44/StarKeyboard-v1.44.apk",
+      "sha256": "2ad4dd6c765f4030930cd30dd012dda8aa74455cc5e748051015e8016262574e",
       "notes": [
-        "输入法改名 Star Keyboard，里面全部改好",
-        "设置里加清除记录的输入",
-        "地球键长按左右滑动切换英简繁，三档循环都能滑到，边缘热区加大"
+        "地球长按滑动40dp一档繁體可切简体；笑脸眼睛加大；底行粗细按Shift箭头统一"
       ]
     },
     "novashot": {
