@@ -90,15 +90,12 @@
     },
     "starformat": {
       "name": "Star Format",
-      "version": "1.0",
-      "versionCode": 1,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starformat-v1.0/StarFormat-v1.0.apk",
-      "sha256": "e2c18d68a143fa12fca90e5712c3dbf504e3314961764e90e881dd5cd344859a",
+      "version": "1.1",
+      "versionCode": 2,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starformat-v1.1/StarFormat-v1.1.apk",
+      "sha256": "56c172ed3eee9573d2747af91d5ebae5914e39b8a6dd58d9c59d88ed7325b834",
       "notes": [
-        "八个功能：视频压缩/格式转换/提取音频/图片压缩/转GIF/视频剪切/合并视频/文件压缩",
-        "输出位置可选并记住",
-        "同时多任务队列",
-        "日志"
+        "修复格式转换/选文件走Nova Files/压缩关闭，图标深蓝满幅无白边"
       ]
     },
     "novamediatv": {
