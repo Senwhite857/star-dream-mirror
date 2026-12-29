@@ -82,13 +82,12 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.33",
-      "versionCode": 54,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.33/MarkSix-v3.33.apk",
-      "sha256": "a830f3b58539a9c906ff62f9c0b99848a26580271da1a320335095f620feccc6",
+      "version": "3.34",
+      "versionCode": 55,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.34/MarkSix-v3.34.apk",
+      "sha256": "077d9d91e5603063c97cf9af6e02f7a7e72f1c81d738907042a68f3ecbfd2cd1",
       "notes": [
-        "背景图真正用上并压缩到约85KB",
-        "模拟摇奖入口提到模拟页最上面"
+        "两套系统彻底分开：模拟页两个入口，一个入口进入一个系统。自己玩摇奖积分独立10万/注单/签到/重置，下注后自己摇立即真扣真加；模拟真实按香港开奖，原积分注单留在这边；两边不能互转。"
       ]
     },
     "starformat": {
