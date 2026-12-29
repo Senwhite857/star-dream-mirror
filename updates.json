@@ -59,12 +59,12 @@
     },
     "novakeyboard": {
       "name": "Nova Keyboard",
-      "version": "1.38",
-      "versionCode": 39,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novakeyboard-v1.38/NovaKeyboard-v1.38.apk",
-      "sha256": "698c5999aed8767727970608b0d707b16c1cf6cbdc7612d5158fc1eb75e69883",
+      "version": "1.39",
+      "versionCode": 40,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novakeyboard-v1.39/NovaKeyboard-v1.39.apk",
+      "sha256": "08ecbe354e810f7568d1dba50e43fdabc79afc79edd71816f9605eeda96d8c19",
       "notes": [
-        "Shift键箭头按照片1:1比例;地球键长按左右滑动选模式松手切换;顺序英/简/繁"
+        "Shift空心箭头线条改细照照片粗细"
       ]
     },
     "novashot": {
