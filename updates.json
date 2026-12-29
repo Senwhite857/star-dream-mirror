@@ -131,13 +131,12 @@
     },
     "novafiles": {
       "name": "Nova Files",
-      "version": "1.21",
-      "versionCode": 22,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novafiles-v1.21/NovaFiles-v1.21.apk",
-      "sha256": "e32fed96cc452ed4cb980516aabb3be434f0a1df272b251196fa8d59b41c674a",
+      "version": "1.22",
+      "versionCode": 23,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novafiles-v1.22/NovaFiles-v1.22.apk",
+      "sha256": "747dab538ed9ef9927e0ce861c3142e1634b29474cee6fbc7024e8261706fa79",
       "notes": [
-        "安卓6兼容target28旧工具打包",
-        "U盘识别"
+        "通用选文件模式供Star Format调用"
       ]
     },
     "startv": {
