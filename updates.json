@@ -110,12 +110,12 @@
     },
     "starremote": {
       "name": "Star Remote",
-      "version": "1.9",
-      "versionCode": 10,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.9/StarRemote-v1.9.apk",
-      "sha256": "f7d28de621e56cbbe3b22b8716a60d505ce0c822a0decf5b64b268fd935d50d3",
+      "version": "1.10",
+      "versionCode": 11,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starremote-v1.10/StarRemote-v1.10.apk",
+      "sha256": "5603d99e54087a36838bc2667d630aded3cc75c0b4c4d8f117c02e0e3296aae1",
       "notes": [
-        "传图片视频文件到电视打开"
+        "配对失效提示重新扫码 连接状态修复"
       ]
     },
     "starreceiver": {
