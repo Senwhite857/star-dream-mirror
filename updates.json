@@ -120,12 +120,12 @@
     },
     "starreceiver": {
       "name": "Star Receiver",
-      "version": "1.7",
-      "versionCode": 8,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starreceiver-v1.7/StarReceiver-v1.7.apk",
-      "sha256": "a8ef48df89954a7a5425ba21ed67306245fb3489c0dfe52f56ba313591033b16",
+      "version": "1.8",
+      "versionCode": 9,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starreceiver-v1.8/StarReceiver-v1.8.apk",
+      "sha256": "1074de20c21f833828e4281ce59d36f1b01f3e4a8f958edbd23a42fa32038ce1",
       "notes": [
-        "方向键控制电视当前界面，不再拉起Nova Media TV"
+        "鸭子图标和手机遥控一样、传图片文件电视打开、安卓6"
       ]
     },
     "novafiles": {
