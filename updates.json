@@ -80,12 +80,13 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.29",
-      "versionCode": 50,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.29/MarkSix-v3.29.apk",
-      "sha256": "fe8ff4305968a01f3aca88bdfbba4ea70d7298772cf4d0d4a0aa8756c669b257",
+      "version": "3.30",
+      "versionCode": 51,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.30/MarkSix-v3.30.apk",
+      "sha256": "d2cd9df11c532f79cec1a3a5c058c56576524929ab4aab476e94ffd3ca126fee",
       "notes": [
-        "模拟摇奖：49球玻璃机器物理滚动碰撞，按一次出一个球按7次出完，出了的球不在机器里49减42，按键声/滚动声/掉球声，摇完模拟结算"
+        "修复安装卡住：删没用背景图，包3.8MB瘦到0.35MB",
+        "模拟摇奖"
       ]
     },
     "starformat": {
