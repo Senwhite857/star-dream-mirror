@@ -77,12 +77,14 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.35",
-      "versionCode": 56,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.35/MarkSix-v3.35.apk",
-      "sha256": "7ff8fedc0f74945ee7b1fc9fa53314381d63aa62c385a9804cb1e267db7c0ae9",
+      "version": "3.36",
+      "versionCode": 57,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.36/MarkSix-v3.36.apk",
+      "sha256": "157ba2b54932cad9488b15f8c80ae46927242e58cd0ed88934ea74e73639044d",
       "notes": [
-        "每种玩法加返回按钮"
+        "摇奖球鲜明红蓝绿实色",
+        "上下摇杆在右边拉杆出球声音开关左边",
+        "全部显示元"
       ]
     },
     "starformat": {
