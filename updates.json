@@ -100,12 +100,12 @@
     },
     "novamediatv": {
       "name": "Nova Media TV",
-      "version": "1.7",
-      "versionCode": 8,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamediatv-v1.7/NovaMediaTV-v1.7.apk",
-      "sha256": "809a6c160bdbe1767319720464c0377016d095057e03fb37f90c811657f9097c",
+      "version": "1.8",
+      "versionCode": 9,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamediatv-v1.8/NovaMediaTV-v1.8.apk",
+      "sha256": "1efcb7607a49ab5236bb10592f7562ab0b45adb01d971910854fd6418f635d9b",
       "notes": [
-        "安卓6能用：target28、去新资源、开机不测速"
+        "遥控焦点手动管理橙色高亮 默认480p可选720/360记住 卡顿自动降档 VPN独立常驻关软件不关"
       ]
     },
     "starremote": {
