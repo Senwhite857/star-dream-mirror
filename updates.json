@@ -153,6 +153,17 @@
       "notes": [
         "安卓6兼容target28旧工具打包"
       ]
+    },
+    "starvoice": {
+      "name": "Star Voice",
+      "version": "1.0",
+      "versionCode": 1,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starvoice-v1.0/StarVoice-v1.0.apk",
+      "sha256": "8eeb0ac7abdcd0d72209f507fef2b6048e0e5882c9041e473c5621b2147d62e2",
+      "notes": [
+        "克隆声音朗读：上传视频/音频/录音，填文字生成语音",
+        "情绪平静开心难过生气，历史可重播下载分享"
+      ]
     }
   }
 }
