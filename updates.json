@@ -2,12 +2,12 @@
   "apps": {
     "stardream": {
       "name": "Star Dream",
-      "version": "2.19",
-      "versionCode": 120,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.19/StarDream-v2.19.apk",
-      "sha256": "98b33486112d45bf08036e3879c68c27565b83fac44868a23d7d7762a14389c3",
+      "version": "2.20",
+      "versionCode": 121,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/stardream-v2.20/StarDream-v2.20.apk",
+      "sha256": "e9328f3b0b91dc718b0dbfbf09b83b1bd0d6050d9b5e8afe67183a0a08394136",
       "notes": [
-        "百度等搜索页轻量模式防卡死；必应搜索排第四"
+        "下载安装包防损坏：apk/zip直下不压缩、完整性校验"
       ]
     },
     "unichat": {
