@@ -80,13 +80,12 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.28",
-      "versionCode": 49,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.28/MarkSix-v3.28.apk",
-      "sha256": "49a1a93d3905ba49a0bcdc7a1fa49e5a25bcddf75681e085126f89a35638287d",
+      "version": "3.29",
+      "versionCode": 50,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.29/MarkSix-v3.29.apk",
+      "sha256": "fe8ff4305968a01f3aca88bdfbba4ea70d7298772cf4d0d4a0aa8756c669b257",
       "notes": [
-        "栏目加第五栏平特一肖",
-        "每栏简易说明"
+        "模拟摇奖：49球玻璃机器物理滚动碰撞，按一次出一个球按7次出完，出了的球不在机器里49减42，按键声/滚动声/掉球声，摇完模拟结算"
       ]
     },
     "starformat": {
