@@ -77,14 +77,13 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.36",
-      "versionCode": 57,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.36/MarkSix-v3.36.apk",
-      "sha256": "157ba2b54932cad9488b15f8c80ae46927242e58cd0ed88934ea74e73639044d",
+      "version": "3.37",
+      "versionCode": 58,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.37/MarkSix-v3.37.apk",
+      "sha256": "93e105e7ad732e004febf780af28871419792610bfdbb06d826c9b9ace95bfa2",
       "notes": [
-        "摇奖球鲜明红蓝绿实色",
-        "上下摇杆在右边拉杆出球声音开关左边",
-        "全部显示元"
+        "修摇奖机器被裁切球看不到",
+        "机器完整显示49球鲜明红蓝绿"
       ]
     },
     "starformat": {
