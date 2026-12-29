@@ -160,6 +160,18 @@
         "克隆声音朗读：上传视频/音频/录音，填文字生成语音",
         "情绪平静开心难过生气，历史可重播下载分享"
       ]
+    },
+    "starkeyboard": {
+      "name": "Star Keyboard",
+      "version": "1.43",
+      "versionCode": 44,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starkeyboard-v1.43/StarKeyboard-v1.43.apk",
+      "sha256": "997e16b1b4edb30802a849e3e13b400292219656df8b3fedd01509e1c1442941",
+      "notes": [
+        "输入法改名 Star Keyboard，里面全部改好",
+        "设置里加清除记录的输入",
+        "地球键长按上下滑动切换英简繁，边缘热区加大"
+      ]
     }
   }
 }
