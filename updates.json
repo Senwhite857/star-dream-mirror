@@ -59,12 +59,12 @@
     },
     "novakeyboard": {
       "name": "Nova Keyboard",
-      "version": "1.41",
-      "versionCode": 42,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novakeyboard-v1.41/NovaKeyboard-v1.41.apk",
-      "sha256": "a52e083394f861fbb87e48b4dd26f7206925f4ec7b9940b4dab2a8c4196f41de",
+      "version": "1.42",
+      "versionCode": 43,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novakeyboard-v1.42/NovaKeyboard-v1.42.apk",
+      "sha256": "00cd52e10db56266ea076df44ff4839956451ae36dc2e13e2c71fd3dba9a7cdc",
       "notes": [
-        "底行地球/模式字/笑脸/横线/麦克风线条粗细统一，表情图标改邪恶笑脸"
+        "表情图标双状态：面板关普通笑脸，开变挑眉坏笑"
       ]
     },
     "novashot": {
