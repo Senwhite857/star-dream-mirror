@@ -35,15 +35,12 @@
     },
     "novanovel": {
       "name": "Nova Novel",
-      "version": "2.22",
-      "versionCode": 33,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novanovel-v2.22/NovaNovel-v2.22.apk",
-      "sha256": "3522ed7b20c9c60de34019e362aba8d962d9e86f72db411b6fa77d02a9437750",
+      "version": "2.23",
+      "versionCode": 34,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novanovel-v2.23/NovaNovel-v2.23.apk",
+      "sha256": "dd752413162d0284c71d8778ad5de0a762e682a867cd388d2afc8dd4544d67ef",
       "notes": [
-        "软件自带升级：打开自动查新版，软件里下载校验后跳安装页",
-        "滑掉就关闭：最近任务上滑，听书停、通知清",
-        "小说同步修复：同日改章也能同步到新版",
-        "阅读页按钮优化：顶栏简洁，听书栏等高同风格，标题无大黄块"
+        "本地书籍全格式导入 EPUB/TXT/PDF/MOBI/AZW3/FB2/DOCX/HTML/Markdown 书架导入扫描点开直接看"
       ]
     },
     "starlink": {
