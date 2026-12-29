@@ -120,12 +120,12 @@
     },
     "starreceiver": {
       "name": "Star Receiver",
-      "version": "1.8",
-      "versionCode": 9,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starreceiver-v1.8/StarReceiver-v1.8.apk",
-      "sha256": "1074de20c21f833828e4281ce59d36f1b01f3e4a8f958edbd23a42fa32038ce1",
+      "version": "1.9",
+      "versionCode": 10,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/starreceiver-v1.9/StarReceiver-v1.9.apk",
+      "sha256": "5e7152b4f6c23aa897c8343c5299d07399b9ca4dfbbb249a304ed82735d3a20a",
       "notes": [
-        "鸭子图标和手机遥控一样、传图片文件电视打开、安卓6"
+        "方向键前台判断修复 配对失效明说 无障碍状态大字"
       ]
     },
     "novafiles": {
