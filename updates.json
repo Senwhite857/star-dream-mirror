@@ -140,12 +140,12 @@
     },
     "startv": {
       "name": "Star TV",
-      "version": "1.4",
-      "versionCode": 5,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/startv-v1.4/StarTV-v1.4.apk",
-      "sha256": "1efaca4afea51cea24bd1bfb3530529e929035bbdf3aada1b78bf5f735824a9c",
+      "version": "1.5",
+      "versionCode": 6,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/startv-v1.5/StarTV-v1.5.apk",
+      "sha256": "a7557b56a0be1a89027ab4531cd45f5aa3e45436ccf2056fc7a1127728ec003a",
       "notes": [
-        "开机自动打开+默认桌面引导"
+        "遥控方向键手动焦点橙色高亮 天气国内源郴州默认"
       ]
     },
     "starvoice": {
