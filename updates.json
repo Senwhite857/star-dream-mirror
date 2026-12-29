@@ -80,10 +80,10 @@
     },
     "marksix": {
       "name": "Mark Six",
-      "version": "3.32",
-      "versionCode": 53,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.32/MarkSix-v3.32.apk",
-      "sha256": "b3efc316fbbc334f8f302a1c8225ce9a11790d0c53dd46042215a923e4179ef7",
+      "version": "3.33",
+      "versionCode": 54,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/marksix-v3.33/MarkSix-v3.33.apk",
+      "sha256": "a830f3b58539a9c906ff62f9c0b99848a26580271da1a320335095f620feccc6",
       "notes": [
         "背景图真正用上并压缩到约85KB",
         "模拟摇奖入口提到模拟页最上面"
