@@ -100,13 +100,12 @@
     },
     "novamediatv": {
       "name": "Nova Media TV",
-      "version": "1.6",
-      "versionCode": 7,
-      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamediatv-v1.6/NovaMediaTV-v1.6.apk",
-      "sha256": "c9b3747bd830895d3d9b23eb6c01d8076ed8704de389d29d567df00457b67498",
+      "version": "1.7",
+      "versionCode": 8,
+      "url": "https://github.com/Senwhite857/star-dream-mirror/releases/download/novamediatv-v1.7/NovaMediaTV-v1.7.apk",
+      "sha256": "809a6c160bdbe1767319720464c0377016d095057e03fb37f90c811657f9097c",
       "notes": [
-        "安卓6台单多源+缓存兜底",
-        "刷新按钮可见"
+        "安卓6能用：target28、去新资源、开机不测速"
       ]
     },
     "starremote": {
